@@ -18,6 +18,13 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Assets\Scripts\main.cpp" />
+    <ClCompile Include="Assets\Scripts\Manager\SceneManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Assets\Scripts\Manager\SceneManager.h" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
@@ -85,7 +92,7 @@
     <Link>
       <AdditionalLibraryDirectories>$(DxLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>celt_vs2015_x86_MDd.lib;DxDrawFunc_vs2015_x86_MDd.lib;DxLib_vs2015_x86_MDd.lib;DxUseCLib_vs2015_x86_MDd.lib;libbulletcollision_vs2015_x86_MDd.lib;libbulletdynamics_vs2015_x86_MDd.lib;libbulletmath_vs2015_x86_MDd.lib;libjpeg_vs2015_x86_MDd.lib;libpng_vs2015_x86_MDd.lib;libtheora_static_vs2015_x86_MDd.lib;libtiff_vs2015_x86_MDd.lib;ogg_static_vs2015_x86_MDd.lib;opus_vs2015_x86_MDd.lib;opusfile_vs2015_x86_MDd.lib;silk_common_vs2015_x86_MDd.lib;vorbis_static_vs2015_x86_MDd.lib;vorbisfile_static_vs2015_x86_MDd.lib;zlib_vs2015_x86_MDd.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <SubSystem>Console</SubSystem>
+      <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <Manifest>
@@ -106,7 +113,7 @@
     <Link>
       <AdditionalLibraryDirectories>$(DxLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>celt_vs2015_x86_MD.lib;DxDrawFunc_vs2015_x86_MD.lib;DxLib_vs2015_x86_MD.lib;DxUseCLib_vs2015_x86_MD.lib;libbulletcollision_vs2015_x86_MD.lib;libbulletdynamics_vs2015_x86_MD.lib;libbulletmath_vs2015_x86_MD.lib;libjpeg_vs2015_x86_MD.lib;libpng_vs2015_x86_MD.lib;libtheora_static_vs2015_x86_MD.lib;libtiff_vs2015_x86_MD.lib;ogg_static_vs2015_x86_MD.lib;opus_vs2015_x86_MD.lib;opusfile_vs2015_x86_MD.lib;silk_common_vs2015_x86_MD.lib;vorbis_static_vs2015_x86_MD.lib;vorbisfile_static_vs2015_x86_MD.lib;zlib_vs2015_x86_MD.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <SubSystem>Console</SubSystem>
+      <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <Manifest>
@@ -125,7 +132,7 @@
     <Link>
       <AdditionalLibraryDirectories>$(DxLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>celt_vs2015_x64_MDd.lib;DxDrawFunc_vs2015_x64_MDd.lib;DxLib_vs2015_x64_MDd.lib;DxUseCLib_vs2015_x64_MDd.lib;libbulletcollision_vs2015_x64_MDd.lib;libbulletdynamics_vs2015_x64_MDd.lib;libbulletmath_vs2015_x64_MDd.lib;libjpeg_vs2015_x64_MDd.lib;libpng_vs2015_x64_MDd.lib;libtheora_static_vs2015_x64_MDd.lib;libtiff_vs2015_x64_MDd.lib;ogg_static_vs2015_x64_MDd.lib;opus_vs2015_x64_MDd.lib;opusfile_vs2015_x64_MDd.lib;silk_common_vs2015_x64_MDd.lib;vorbis_static_vs2015_x64_MDd.lib;vorbisfile_static_vs2015_x64_MDd.lib;zlib_vs2015_x64_MDd.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <SubSystem>Console</SubSystem>
+      <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <Manifest>
@@ -146,20 +153,13 @@
     <Link>
       <AdditionalLibraryDirectories>$(DxLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>celt_vs2015_x64_MD.lib;DxDrawFunc_vs2015_x64_MD.lib;DxLib_vs2015_x64_MD.lib;DxUseCLib_vs2015_x64_MD.lib;libbulletcollision_vs2015_x64_MD.lib;libbulletdynamics_vs2015_x64_MD.lib;libbulletmath_vs2015_x64_MD.lib;libjpeg_vs2015_x64_MD.lib;libpng_vs2015_x64_MD.lib;libtheora_static_vs2015_x64_MD.lib;libtiff_vs2015_x64_MD.lib;ogg_static_vs2015_x64_MD.lib;opus_vs2015_x64_MD.lib;opusfile_vs2015_x64_MD.lib;silk_common_vs2015_x64_MD.lib;vorbis_static_vs2015_x64_MD.lib;vorbisfile_static_vs2015_x64_MD.lib;zlib_vs2015_x64_MD.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <SubSystem>Console</SubSystem>
+      <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <ClCompile Include="Assets\Scripts\Player.cpp" />
-    <ClCompile Include="ソース.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="Assets\Scripts\Player.h" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

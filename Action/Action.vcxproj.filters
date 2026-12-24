@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="ソース.cpp" />
-    <ClCompile Include="Assets\Scripts\Player.cpp" />
-  </ItemGroup>
-  <ItemGroup>
     <Filter Include="Assets">
       <UniqueIdentifier>{3FFCD361-E3D9-4DC2-8460-F2ABAB7B1637}</UniqueIdentifier>
     </Filter>
@@ -19,6 +15,10 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Assets\Scripts\Player.h" />
+    <ClCompile Include="Assets\Scripts\Manager\SceneManager.cpp" />
+    <ClCompile Include="Assets\Scripts\main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Assets\Scripts\Manager\SceneManager.h" />
   </ItemGroup>
 </Project>
