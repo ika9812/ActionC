@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="ソース.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{3FFCD361-E3D9-4DC2-8460-F2ABAB7B1637}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Models">
+      <UniqueIdentifier>{8C87FF89-FC60-46A2-A11B-BCD5D253D2BC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Scripts">
+      <UniqueIdentifier>{DFA4D7F5-8B9E-402F-B4C5-23CDC5A2D19F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Scripts\Player">
+      <UniqueIdentifier>{3d5cbb84-297b-44a6-a797-64017f2c3c2e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
