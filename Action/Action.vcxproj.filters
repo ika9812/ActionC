@@ -2,6 +2,7 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <ClCompile Include="ソース.cpp" />
+    <ClCompile Include="Assets\Scripts\Player.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Assets">
@@ -16,5 +17,8 @@
     <Filter Include="Assets\Scripts\Player">
       <UniqueIdentifier>{3d5cbb84-297b-44a6-a797-64017f2c3c2e}</UniqueIdentifier>
     </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Assets\Scripts\Player.h" />
   </ItemGroup>
 </Project>
